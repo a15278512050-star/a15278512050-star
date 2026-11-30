@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I build small game reference sites.
 
-<!--
-**a15278512050-star/a15278512050-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Maintaining **[PatchTable](https://patchtable.com/)** - fast, no-ads reference pages for HoYoverse titles.
+Static pages, no login, no paywall.
 
-Here are some ideas to get you started:
+**Petit Planet** (global launch Dec 4, 2026):
+- [Petit Planet hub](https://patchtable.com/petit-planet/)
+- [Release date & pre-download](https://patchtable.com/petit-planet/download/)
+- [Redeem codes](https://patchtable.com/petit-planet/codes/)
+- [Characters & neighbors](https://patchtable.com/petit-planet/characters/)
+- [Is it a gacha game?](https://patchtable.com/petit-planet/is-it-a-gacha/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Genshin Impact**: [character builds & materials](https://patchtable.com/genshin/characters/)
